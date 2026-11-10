@@ -1,0 +1,33 @@
+{
+  "name": "@zarr-developers/vitepress-theme",
+  "version": "0.1.0",
+  "description": "Shared VitePress config and theme for the Zarr websites",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zarr-developers/vitepress-theme.git"
+  },
+  "type": "module",
+  "exports": {
+    "./config": "./config.mjs",
+    "./theme": "./theme/index.mjs",
+    "./theme/style.css": "./theme/style.css"
+  },
+  "files": [
+    "config.mjs",
+    "theme"
+  ],
+  "scripts": {
+    "example:dev": "vitepress dev example",
+    "example:build": "vitepress build example"
+  },
+  "peerDependencies": {
+    "vitepress": "^1.6.0"
+  },
+  "devDependencies": {
+    "vitepress": "1.6.4"
+  },
+  "overrides": {
+    "esbuild": "0.25.0"
+  }
+}
