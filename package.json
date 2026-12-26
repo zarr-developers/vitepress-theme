@@ -1,6 +1,6 @@
 {
   "name": "@zarr-developers/vitepress-theme",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Shared VitePress config and theme for the Zarr websites",
   "license": "MIT",
   "repository": {

@@ -21,6 +21,7 @@ const PACKAGE_NAME = '@zarr-developers/vitepress-theme'
 export const SITES = {
   'zarr.dev': 'https://zarr.dev',
   extensions: 'https://extensions.zarr.dev',
+  zeps: 'https://zarr.dev/zeps',
 }
 
 /**
@@ -39,7 +40,7 @@ const NAV = [
       { text: 'Overview', site: 'zarr.dev', link: '/community' },
       { text: 'Affiliated Projects', site: 'zarr.dev', link: '/affiliated-projects' },
       { text: 'Office Hours', site: 'zarr.dev', link: '/office-hours' },
-      { text: 'ZEPs', link: 'https://zarr.dev/zeps/' },
+      { text: 'ZEPs', site: 'zeps', link: '/' },
       { text: 'Slides', site: 'zarr.dev', link: '/slides' },
     ],
   },
@@ -104,7 +105,8 @@ export function zarrConfig({ site, title, description, repo, github = `https://g
     description,
     cleanUrls: true,
     lastUpdated: true,
-    sitemap: { hostname: url },
+    // Without the trailing slash, the sitemap would drop the path of a site like zarr.dev/zeps.
+    sitemap: { hostname: `${url}/` },
     head: [
       ['link', { rel: 'icon', type: 'image/x-icon', href: asset('/favicon.ico') }],
       ['link', { rel: 'icon', type: 'image/png', sizes: '16x16', href: asset('/favicon-16x16.png') }],
