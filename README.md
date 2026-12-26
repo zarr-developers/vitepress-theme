@@ -6,6 +6,7 @@ Shared [VitePress](https://vitepress.dev/) config and theme for the Zarr website
 |---|---|
 | https://zarr.dev | [zarr-developers/zarr-developers.github.io](https://github.com/zarr-developers/zarr-developers.github.io) |
 | https://extensions.zarr.dev | [zarr-developers/zarr-extensions](https://github.com/zarr-developers/zarr-extensions) |
+| https://zarr.dev/zeps/ | [zarr-developers/zeps](https://github.com/zarr-developers/zeps) |
 
 Each site keeps its own repo, content and deployment, and pins a version of this package.
 
@@ -24,7 +25,7 @@ Each site keeps its own repo, content and deployment, and pins a version of this
 Install it from a release tag:
 
 ```bash
-npm install github:zarr-developers/vitepress-theme#v0.1.0
+npm install github:zarr-developers/vitepress-theme#v0.2.0
 ```
 
 `.vitepress/config.mts`:
